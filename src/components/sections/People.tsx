@@ -116,7 +116,8 @@ function Avatar({
 // ── Main Section ─────────────────────────────────────────────────────────────
 export default function People() {
   const founder = PEOPLE.find((p) => p.isFounder)!;
-  const rest = PEOPLE.filter((p) => !p.isFounder);
+  const rest: Person[] = []
+  // PEOPLE.filter((p) => !p.isFounder);
 
   return (
     <section
